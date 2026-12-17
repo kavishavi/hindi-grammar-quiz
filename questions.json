@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "hg-1",
+      "category": "व्याकरण",
+      "question": "“वह आज स्कूल गया।” इस वाक्य में सर्वनाम कौन-सा है?",
+      "correct_answer": "2",
+      "note": "“वह” किसी व्यक्ति के नाम की जगह आया है, इसलिए यह सर्वनाम है।",
+      "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/",
+      "option_1": "आज",
+      "option_2": "वह",
+      "option_3": "स्कूल",
+      "option_4": "गया"
+    },
+    {
+      "id": "hg-2",
+      "category": "वर्तनी",
+      "question": "रिक्त स्थान के लिए सही वर्तनी चुनिए: “___ दरवाज़ा बंद कर दें।”",
+      "correct_answer": "4",
+      "note": "मानक वर्तनी “कृपया” है। इसमें “कृ” के बाद “प” और “या” आते हैं।",
+      "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-kripaya",
+      "option_1": "क्रिपया",
+      "option_2": "कृपीया",
+      "option_3": "कृप्या",
+      "option_4": "कृपया"
+    },
+    {
+      "id": "hg-3",
+      "category": "वर्तनी",
+      "question": "“बड़ों की शुभकामना” के अर्थ में सही वर्तनी कौन-सी है?",
+      "correct_answer": "1",
+      "note": "सही रूप “आशीर्वाद” है। इसमें “शी” की ई-मात्रा और “र्व” का रेफ आता है।",
+      "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-aashiirvaad",
+      "option_1": "आशीर्वाद",
+      "option_2": "आशिर्वाद",
+      "option_3": "आर्शीवाद",
+      "option_4": "आशीरवाद"
+    },
+    {
+      "id": "hg-4",
+      "category": "व्याकरण",
+      "question": "रिक्त स्थान भरिए: “रीना ने दो किताबें ___।”",
+      "correct_answer": "3",
+      "note": "यहाँ “ने” लगा है और कर्म “दो किताबें” के साथ “को” नहीं है। इसलिए क्रिया स्त्रीलिंग बहुवचन “पढ़ीं” होगी।",
+      "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-perfective-aspect/",
+      "option_1": "पढ़ा",
+      "option_2": "पढ़ी",
+      "option_3": "पढ़ीं",
+      "option_4": "पढ़े"
+    },
+    {
+      "id": "hg-5",
+      "category": "वर्तनी",
+      "question": "“किसी विषय को देखने का नज़रिया” के अर्थ में सही वर्तनी चुनिए।",
+      "correct_answer": "2",
+      "note": "“दृष्टि” और “कोण” मिलकर “दृष्टिकोण” बनाते हैं। “ष्टि” में छोटी इ की मात्रा और अंत में “ण” है।",
+      "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दृष्टिकोण",
+      "option_1": "दृष्टीकोण",
+      "option_2": "दृष्टिकोण",
+      "option_3": "द्रष्टिकोण",
+      "option_4": "दृष्टिकोन"
+    },
+    {
+      "id": "hg-6",
+      "category": "व्याकरण",
+      "question": "“माली ने पौधों को सींचा।” मूल अर्थ और काल बनाए रखते हुए कर्मवाच्य रूप चुनिए।",
+      "correct_answer": "4",
+      "note": "“सींचा गया” भूतकाल में कर्मवाच्य है। “जाता है” वर्तमान की आदत बताता है और “जाएगा” भविष्य बताता है।",
+      "source": "https://hindi.tiwariacademy.com/ncert-solutions/class-8/hindi/grammar/chapter-12/",
+      "option_1": "माली ने पौधों को सींच दिया।",
+      "option_2": "माली द्वारा पौधों को सींचा जाएगा।",
+      "option_3": "माली द्वारा पौधों को सींचा जाता है।",
+      "option_4": "माली द्वारा पौधों को सींचा गया।"
+    }
+  ]
+}

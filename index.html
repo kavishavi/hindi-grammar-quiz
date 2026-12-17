@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="hi"><head>
+<script>
+(function () {
+  if (window.self !== window.top) return;
+  var incoming = new URLSearchParams(location.search);
+  if (incoming.get('practice') === '1') return;
+  var destination = new URL('/qwizbook/', location.origin);
+  destination.hash = 'post-hindi-grammar-quiz';
+  location.replace(destination.href);
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>हिन्दी व्याकरण एवं वर्तनी</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="quiz-container"><nav class="utility" aria-label="क्विज़ के नियंत्रण"><button type="button" id="help">कैसे खेलें</button></nav><header class="header-section"><div class="header-top"><h1 class="app-title">हिन्दी व्याकरण एवं वर्तनी</h1><p class="day-label" id="day-label"></p></div></header><p class="practice-banner" id="mode" hidden></p><div class="progress-navigation" id="dots" aria-label="प्रश्न"></div><div class="questions-container"><section class="question-box" id="question-area" hidden><div class="category-tag" id="category"></div><h2 class="question-text" id="question-text" tabindex="-1"></h2><div class="options-list" id="options" role="group" aria-label="उत्तर के विकल्प"></div><button type="button" class="submit-button" disabled>जवाब दें</button><p id="feedback" aria-live="polite"></p><p id="answer-note" class="answer-note" hidden></p><div class="quiz-nav-buttons"><button type="button" class="nav-btn" id="prev">पिछला</button><button type="button" class="nav-btn" id="next">अगला</button></div></section></div><p id="status" role="status">क्विज़ खुल रही है…</p><section id="result-section" hidden><p class="result" id="result" aria-live="polite"></p><button class="open-share-btn" id="share" type="button">स्कोर साझा करें</button></section></main>
+<dialog id="help-panel" aria-labelledby="help-title"><h2 id="help-title">कैसे खेलें</h2><p>व्याकरण और वर्तनी के छह सवाल हैं। हर सवाल के लिए तीन मौके हैं। पहली, दूसरी या तीसरी कोशिश में सही जवाब देने पर 10, 9 या 8 अंक मिलेंगे। गलत रहने पर 0 अंक। सवाल पूरा होने के बाद उसका नंबर दबाकर व्याख्या और स्रोत फिर देख सकते हैं।</p><p>यह एक ही दौर है, दैनिक क्विज़ नहीं। कुल 60 अंक हैं।</p><form method="dialog"><button>बंद करें</button></form></dialog>
+<dialog id="share-panel" aria-labelledby="share-title"><h2 id="share-title">स्कोर साझा करें</h2><textarea id="share-text" aria-label="स्कोर का टेक्स्ट" readonly></textarea><p><button id="copy" type="button">कॉपी करें</button></p><form method="dialog"><button>बंद करें</button></form></dialog>
+<script src="app.js" defer></script></body></html>
