@@ -72,5 +72,546 @@
       "option_3": "माली द्वारा पौधों को सींचा जाता है।",
       "option_4": "माली द्वारा पौधों को सींचा गया।"
     }
+  ],
+  "days": [
+    {
+      "date": "2026-12-18",
+      "questions": [
+        {
+          "id": "hg-1",
+          "category": "व्याकरण",
+          "question": "“वह आज स्कूल गया।” इस वाक्य में सर्वनाम कौन-सा है?",
+          "correct_answer": "2",
+          "note": "“वह” किसी व्यक्ति के नाम की जगह आया है, इसलिए यह सर्वनाम है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/",
+          "option_1": "आज",
+          "option_2": "वह",
+          "option_3": "स्कूल",
+          "option_4": "गया"
+        },
+        {
+          "id": "hg-2",
+          "category": "वर्तनी",
+          "question": "रिक्त स्थान के लिए सही वर्तनी चुनिए: “___ दरवाज़ा बंद कर दें।”",
+          "correct_answer": "4",
+          "note": "मानक वर्तनी “कृपया” है। इसमें “कृ” के बाद “प” और “या” आते हैं।",
+          "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-kripaya",
+          "option_1": "क्रिपया",
+          "option_2": "कृपीया",
+          "option_3": "कृप्या",
+          "option_4": "कृपया"
+        },
+        {
+          "id": "hg-3",
+          "category": "वर्तनी",
+          "question": "“बड़ों की शुभकामना” के अर्थ में सही वर्तनी कौन-सी है?",
+          "correct_answer": "1",
+          "note": "सही रूप “आशीर्वाद” है। इसमें “शी” की ई-मात्रा और “र्व” का रेफ आता है।",
+          "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-aashiirvaad",
+          "option_1": "आशीर्वाद",
+          "option_2": "आशिर्वाद",
+          "option_3": "आर्शीवाद",
+          "option_4": "आशीरवाद"
+        },
+        {
+          "id": "hg-4",
+          "category": "व्याकरण",
+          "question": "रिक्त स्थान भरिए: “रीना ने दो किताबें ___।”",
+          "correct_answer": "3",
+          "note": "यहाँ “ने” लगा है और कर्म “दो किताबें” के साथ “को” नहीं है। इसलिए क्रिया स्त्रीलिंग बहुवचन “पढ़ीं” होगी।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-perfective-aspect/",
+          "option_1": "पढ़ा",
+          "option_2": "पढ़ी",
+          "option_3": "पढ़ीं",
+          "option_4": "पढ़े"
+        },
+        {
+          "id": "hg-5",
+          "category": "वर्तनी",
+          "question": "“किसी विषय को देखने का नज़रिया” के अर्थ में सही वर्तनी चुनिए।",
+          "correct_answer": "2",
+          "note": "“दृष्टि” और “कोण” मिलकर “दृष्टिकोण” बनाते हैं। “ष्टि” में छोटी इ की मात्रा और अंत में “ण” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दृष्टिकोण",
+          "option_1": "दृष्टीकोण",
+          "option_2": "दृष्टिकोण",
+          "option_3": "द्रष्टिकोण",
+          "option_4": "दृष्टिकोन"
+        },
+        {
+          "id": "hg-6",
+          "category": "व्याकरण",
+          "question": "“माली ने पौधों को सींचा।” मूल अर्थ और काल बनाए रखते हुए कर्मवाच्य रूप चुनिए।",
+          "correct_answer": "4",
+          "note": "“सींचा गया” भूतकाल में कर्मवाच्य है। “जाता है” वर्तमान की आदत बताता है और “जाएगा” भविष्य बताता है।",
+          "source": "https://hindi.tiwariacademy.com/ncert-solutions/class-8/hindi/grammar/chapter-12/",
+          "option_1": "माली ने पौधों को सींच दिया।",
+          "option_2": "माली द्वारा पौधों को सींचा जाएगा।",
+          "option_3": "माली द्वारा पौधों को सींचा जाता है।",
+          "option_4": "माली द्वारा पौधों को सींचा गया।"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "questions": [
+        {
+          "id": "hg-7",
+          "category": "आसान · विशेषण",
+          "question": "“हरी पत्तियाँ हवा में हिल रही थीं।” इसमें “हरी” किस शब्द की विशेषता बताता है?",
+          "option_1": "हवा",
+          "option_2": "पत्तियाँ",
+          "option_3": "में",
+          "option_4": "हिल",
+          "correct_answer": "2",
+          "note": "“हरी” पत्तियों का रंग बताता है, इसलिए यहाँ यह विशेषण है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-8",
+          "category": "आसान · वर्तनी",
+          "question": "सही रूप चुनिए: “आपको एक पेंसिल ___।”",
+          "option_1": "चाहियै",
+          "option_2": "चाहिऐ",
+          "option_3": "चाहीए",
+          "option_4": "चाहिए",
+          "correct_answer": "4",
+          "note": "यहाँ “चाहिए” का अर्थ है कि एक पेंसिल की ज़रूरत है।",
+          "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-chaahie"
+        },
+        {
+          "id": "hg-9",
+          "category": "मध्यम · शब्द-भेद",
+          "question": "“बच्चे धीरे-धीरे चले।” “धीरे-धीरे” का काम क्या है?",
+          "option_1": "चलने का तरीका बताना",
+          "option_2": "बच्चों की संख्या बताना",
+          "option_3": "चलने की जगह बताना",
+          "option_4": "बच्चों का नाम बताना",
+          "correct_answer": "1",
+          "note": "“धीरे-धीरे” बताता है कि बच्चे कैसे चले। यह रीतिवाचक क्रियाविशेषण है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-10",
+          "category": "मध्यम · वर्तनी",
+          "question": "“ज़रूरी” के अर्थ में सही वर्तनी कौन-सी है?",
+          "option_1": "आवश्येक",
+          "option_2": "अवश्यक",
+          "option_3": "आवश्यक",
+          "option_4": "आवष्यक",
+          "correct_answer": "3",
+          "note": "“आवश्यक” में शुरू में “आ” और बीच में “श्य” आता है।",
+          "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-aavashyak"
+        },
+        {
+          "id": "hg-11",
+          "category": "कठिन · विशेषण",
+          "question": "“मेज़ पर तीन किताबें रखी हैं।” “तीन” किस प्रकार का विशेषण है?",
+          "option_1": "गुणवाचक",
+          "option_2": "संख्यावाचक",
+          "option_3": "परिमाणवाचक",
+          "option_4": "सार्वनामिक",
+          "correct_answer": "2",
+          "note": "“तीन” किताबों की निश्चित संख्या बताता है। इसलिए यह निश्चित संख्यावाचक विशेषण है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-12",
+          "category": "सबसे कठिन · वर्तनी",
+          "question": "अभिनंदन के अर्थ में सही शब्द भरिए: “अतिथियों का ___ किया गया।”",
+          "option_1": "सवागत",
+          "option_2": "स्वागात",
+          "option_3": "स्वगात",
+          "option_4": "स्वागत",
+          "correct_answer": "4",
+          "note": "“स्वागत” में “स्” और “व” मिलकर “स्व” बनाते हैं। “ग” पर आ की मात्रा नहीं लगती।",
+          "source": "https://www.hindwi.org/hindi-dictionary/meaning-of-svaagat"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "questions": [
+        {
+          "id": "hg-13",
+          "category": "आसान · वर्तनी",
+          "question": "“जो काम हमने आज किया वह ___ था।” “ख़ास” के अर्थ में सही शब्द चुनिए।",
+          "option_1": "वीशेष",
+          "option_2": "विशेश",
+          "option_3": "विशेष",
+          "option_4": "विशेस",
+          "correct_answer": "3",
+          "note": "मानक रूप “विशेष” है। अंत में “ष” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विशेष"
+        },
+        {
+          "id": "hg-14",
+          "category": "आसान · आदेश",
+          "question": "दोस्त से “तुम” कहकर बात करते हैं। “तुम यहाँ ___।” में आमंत्रण का सही क्रिया-रूप क्या है?",
+          "option_1": "बैठो",
+          "option_2": "बैठा",
+          "option_3": "बैठूँ",
+          "option_4": "बैठना था",
+          "correct_answer": "1",
+          "note": "“बैठो” यहाँ “तुम” के साथ अनुरोध या निर्देश देने का रूप है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar_imperative-construction/"
+        },
+        {
+          "id": "hg-15",
+          "category": "मध्यम · वर्तनी",
+          "question": "“जीत की खबर से टीम में बड़ा ___ था।” सही वर्तनी चुनिए।",
+          "option_1": "उतसाह",
+          "option_2": "उत्साहः",
+          "option_3": "उत्सहा",
+          "option_4": "उत्साह",
+          "correct_answer": "4",
+          "note": "“उत्साह” में “त्” और “स” मिलकर “त्स” बनाते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/उत्साह"
+        },
+        {
+          "id": "hg-16",
+          "category": "मध्यम · काल",
+          "question": "“अगले महीने हम जयपुर ___।” भविष्य का सही रूप चुनिए।",
+          "option_1": "जाते थे",
+          "option_2": "जाएँगे",
+          "option_3": "गए थे",
+          "option_4": "जा चुके हैं",
+          "correct_answer": "2",
+          "note": "“जाएँगे” आने वाले समय की क्रिया बताता है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-7_grammar-simple-future-tense/"
+        },
+        {
+          "id": "hg-17",
+          "category": "कठिन · वर्तनी",
+          "question": "“चित्रों की ___ रविवार तक खुली है।” रिक्त स्थान का सही शब्द कौन-सा है?",
+          "option_1": "प्रदर्शनी",
+          "option_2": "प्रदर्शनि",
+          "option_3": "प्रदर्षनी",
+          "option_4": "प्रर्दशनी",
+          "correct_answer": "1",
+          "note": "“प्रदर्शनी” में “र्श” और अंत में दीर्घ “नी” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रदर्शनी"
+        },
+        {
+          "id": "hg-18",
+          "category": "सबसे कठिन · शब्द-भेद",
+          "question": "“रस्सी कितनी लंबी है?” “कितनी” यहाँ किस चीज़ के बारे में पूछता है?",
+          "option_1": "रंग",
+          "option_2": "गिनती",
+          "option_3": "लंबाई",
+          "option_4": "समय",
+          "correct_answer": "3",
+          "note": "यहाँ “कितनी” से रस्सी की लंबाई पूछी गई है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "questions": [
+        {
+          "id": "hg-19",
+          "category": "आसान · वर्तनी",
+          "question": "विद्यालय में होने वाली जाँच के लिए सही वर्तनी कौन-सी है?",
+          "option_1": "परिक्षा",
+          "option_2": "परीक्षा",
+          "option_3": "परीच्छा",
+          "option_4": "परिक्ष्या",
+          "correct_answer": "2",
+          "note": "“परीक्षा” में “री” की दीर्घ ई और फिर “क्ष” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/परीक्षा"
+        },
+        {
+          "id": "hg-20",
+          "category": "आसान · शब्द-भेद",
+          "question": "“बगीचे में मोर नाचा।” कौन-सा शब्द क्रिया है?",
+          "option_1": "मोर",
+          "option_2": "बगीचे",
+          "option_3": "में",
+          "option_4": "नाचा",
+          "correct_answer": "4",
+          "note": "“नाचा” बताता है कि मोर ने क्या किया।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-21",
+          "category": "मध्यम · वर्तनी",
+          "question": "“लेख का पहला ___ छोटा है।” सही शब्द चुनिए।",
+          "option_1": "अनुच्छेद",
+          "option_2": "अनुछेद",
+          "option_3": "अनुच्छैद",
+          "option_4": "अनुच्चेद",
+          "correct_answer": "1",
+          "note": "“अनुच्छेद” में “च्छ” का संयुक्त रूप है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/अनुच्छेद"
+        },
+        {
+          "id": "hg-22",
+          "category": "मध्यम · क्रिया",
+          "question": "किस वाक्य में क्रिया का कोई सीधा कर्म नहीं है?",
+          "option_1": "बच्चे ने आम खाया।",
+          "option_2": "बच्चा पत्र लिखता है।",
+          "option_3": "बच्चा सो गया।",
+          "option_4": "बच्चा गेंद फेंकता है।",
+          "correct_answer": "3",
+          "note": "“सोना” यहाँ अकर्मक क्रिया है। बाकी वाक्यों में आम, पत्र और गेंद कर्म हैं।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-perfective-aspect/"
+        },
+        {
+          "id": "hg-23",
+          "category": "कठिन · वर्तनी",
+          "question": "“अच्छे प्रदर्शन की सबने ___ की।” सही रूप चुनिए।",
+          "option_1": "प्रसंशा",
+          "option_2": "प्रशंसा",
+          "option_3": "प्रशंशा",
+          "option_4": "प्रसँसा",
+          "correct_answer": "2",
+          "note": "“प्रशंसा” में पहले “शं” और अंत में “सा” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रशंसा"
+        },
+        {
+          "id": "hg-24",
+          "category": "सबसे कठिन · क्रिया",
+          "question": "“मीरा और तारा कल भाषण ___।” देने का सही भविष्यकालीन रूप कौन-सा है?",
+          "option_1": "देगी",
+          "option_2": "दूँगी",
+          "option_3": "देगा",
+          "option_4": "देंगी",
+          "correct_answer": "4",
+          "note": "दोनों कर्ता स्त्रीलिंग हैं। तीसरे पुरुष के स्त्रीलिंग बहुवचन में “देंगी” होगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-7_grammar-simple-future-tense/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "questions": [
+        {
+          "id": "hg-25",
+          "category": "आसान · वर्तनी",
+          "question": "“इस पुस्तक की प्रति बहुत ___ है।” मुश्किल से मिलने वाली चीज़ के लिए सही शब्द चुनिए।",
+          "option_1": "दूरलभ",
+          "option_2": "दुर्लब",
+          "option_3": "दुर्लभ",
+          "option_4": "दुलर्भ",
+          "correct_answer": "3",
+          "note": "मानक वर्तनी “दुर्लभ” है, जिसमें “र्ल” और अंत में “भ” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दुर्लभ"
+        },
+        {
+          "id": "hg-26",
+          "category": "आसान · शब्द-भेद",
+          "question": "“चाय और कॉफ़ी दोनों उपलब्ध हैं।” इनमें दो विकल्पों को जोड़ने वाला शब्द कौन-सा है?",
+          "option_1": "और",
+          "option_2": "चाय",
+          "option_3": "दोनों",
+          "option_4": "उपलब्ध",
+          "correct_answer": "1",
+          "note": "“और” चाय तथा कॉफ़ी को जोड़ता है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-27",
+          "category": "मध्यम · वर्तनी",
+          "question": "“समिति ने आज अपना ___ सुनाया।” सही रूप भरिए।",
+          "option_1": "निरणय",
+          "option_2": "निर्नय",
+          "option_3": "निर्ण्य",
+          "option_4": "निर्णय",
+          "correct_answer": "4",
+          "note": "“निर्णय” में “र्ण” आता है, “र्न” नहीं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/निर्णय"
+        },
+        {
+          "id": "hg-28",
+          "category": "मध्यम · वाच्य",
+          "question": "“खिड़की खोली गई।” इस वाक्य का वाच्य पहचानिए।",
+          "option_1": "कर्तृवाच्य",
+          "option_2": "कर्मवाच्य",
+          "option_3": "भाववाच्य",
+          "option_4": "इनमें कोई नहीं",
+          "correct_answer": "2",
+          "note": "क्रिया “खोली गई” का रूप “खिड़की” के स्त्रीलिंग से मेल खाता है। यह कर्मवाच्य है।",
+          "source": "https://hindi.tiwariacademy.com/ncert-solutions/class-8/hindi/grammar/chapter-12/"
+        },
+        {
+          "id": "hg-29",
+          "category": "कठिन · वर्तनी",
+          "question": "“सब लोग अपने विचार रखने के लिए ___ हैं।” सही शब्द चुनिए।",
+          "option_1": "स्वतंत्र",
+          "option_2": "स्वतंत्र्र",
+          "option_3": "स्वतन्तर",
+          "option_4": "स्वातंत्र",
+          "correct_answer": "1",
+          "note": "यहाँ मानक रूप “स्वतंत्र” है। “तं” के बाद “त्र” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/स्वतंत्र"
+        },
+        {
+          "id": "hg-30",
+          "category": "सबसे कठिन · आदेश",
+          "question": "“तू यह किताब पढ़।” इसे “तुम” वाले संबोधन में बदलें, बाकी अर्थ न बदलें।",
+          "option_1": "तुम यह किताब पढ़ते हो।",
+          "option_2": "तुम यह किताब पढ़ोगे।",
+          "option_3": "तुम यह किताब पढ़ो।",
+          "option_4": "तुम यह किताब पढ़ चुके हो।",
+          "correct_answer": "3",
+          "note": "“पढ़ो” आदेश या अनुरोध का रूप है। बाकी विकल्प आदत, भविष्य या पूरी हो चुकी क्रिया बताते हैं।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar_imperative-construction/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "questions": [
+        {
+          "id": "hg-31",
+          "category": "आसान · वर्तनी",
+          "question": "“संगीत का ___ शाम छह बजे शुरू होगा।” किस विकल्प में शब्द सही लिखा है?",
+          "option_1": "कार्यकरम",
+          "option_2": "कार्यक्रम",
+          "option_3": "कारयक्रम",
+          "option_4": "कार्यक्र्म",
+          "correct_answer": "2",
+          "note": "“कार्यक्रम” में “कार्य” और “क्रम” दोनों पूरे लिखे जाते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/कार्यक्रम"
+        },
+        {
+          "id": "hg-32",
+          "category": "आसान · शब्द-भेद",
+          "question": "“यह मेरा बैग है।” किस शब्द से पता चलता है कि बैग किसका है?",
+          "option_1": "यह",
+          "option_2": "बैग",
+          "option_3": "है",
+          "option_4": "मेरा",
+          "correct_answer": "4",
+          "note": "“मेरा” वक्ता और बैग के बीच संबंध बताता है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-33",
+          "category": "मध्यम · वर्तनी",
+          "question": "“मुझे समारोह का ___ मिला।” बुलावे के लिए सही शब्द चुनिए।",
+          "option_1": "निमंत्रण",
+          "option_2": "नीमंत्रण",
+          "option_3": "निमंत्रन",
+          "option_4": "निमण्त्रण",
+          "correct_answer": "1",
+          "note": "“निमंत्रण” में पहली मात्रा छोटी इ है और अंत में “ण” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/निमंत्रण"
+        },
+        {
+          "id": "hg-34",
+          "category": "मध्यम · क्रिया",
+          "question": "“तुमने खिड़की ___।” पूरी हुई क्रिया का सही रूप चुनिए।",
+          "option_1": "खोला",
+          "option_2": "खोले",
+          "option_3": "खोली",
+          "option_4": "खोलीं",
+          "correct_answer": "3",
+          "note": "“खिड़की” स्त्रीलिंग एकवचन है और उसके साथ “को” नहीं है, इसलिए “खोली” आएगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-perfective-aspect/"
+        },
+        {
+          "id": "hg-35",
+          "category": "कठिन · वर्तनी",
+          "question": "सही रूप चुनिए: “इस कहानी को ___ में सुनाइए।”",
+          "option_1": "संछेप",
+          "option_2": "संक्षेप",
+          "option_3": "संक्षैप",
+          "option_4": "सक्षेप",
+          "correct_answer": "2",
+          "note": "“संक्षेप” में अनुस्वार के बाद “क्षे” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/संक्षेप"
+        },
+        {
+          "id": "hg-36",
+          "category": "सबसे कठिन · भविष्यकाल",
+          "question": "एक पुरुष अपने मित्र से कहता है: “मैं कल तुम्हें जवाब ___।” “देना” का सही भविष्य रूप क्या है?",
+          "option_1": "दूँगी",
+          "option_2": "देंगे",
+          "option_3": "दोगे",
+          "option_4": "दूँगा",
+          "correct_answer": "4",
+          "note": "“मैं” बोलने वाले का बोध कराता है। पुरुष वक्ता यहाँ “दूँगा” कहेगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-7_grammar-simple-future-tense/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "questions": [
+        {
+          "id": "hg-37",
+          "category": "आसान · वर्तनी",
+          "question": "“उसकी मुस्कान बता रही थी कि वह मदद के लिए ___ है।” सही रूप चुनिए।",
+          "option_1": "कृतग्य",
+          "option_2": "कृतज्य",
+          "option_3": "कृतज्ञ",
+          "option_4": "कृतज्ञ्य",
+          "correct_answer": "3",
+          "note": "“कृतज्ञ” का अर्थ है उपकार मानने वाला। अंत में “ज्ञ” लिखा जाता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/कृतज्ञ"
+        },
+        {
+          "id": "hg-38",
+          "category": "आसान · शब्द-भेद",
+          "question": "“अरे! तुम यहाँ कैसे?” किस शब्द से आश्चर्य व्यक्त हुआ है?",
+          "option_1": "अरे",
+          "option_2": "तुम",
+          "option_3": "यहाँ",
+          "option_4": "कैसे",
+          "correct_answer": "1",
+          "note": "“अरे” विस्मयादिबोधक है, जो यहाँ आश्चर्य व्यक्त करता है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-39",
+          "category": "मध्यम · वर्तनी",
+          "question": "“शिक्षक ने नियम समझाने के लिए एक ___ दिया।” उदाहरण के अर्थ में सही शब्द चुनिए।",
+          "option_1": "दृष्तांत",
+          "option_2": "दृष्टान्त्त",
+          "option_3": "दृष्टांन्त",
+          "option_4": "दृष्टांत",
+          "correct_answer": "4",
+          "note": "“दृष्टांत” उदाहरण के अर्थ में आता है। इसकी वर्तनी में “ष्टां” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दृष्टांत"
+        },
+        {
+          "id": "hg-40",
+          "category": "मध्यम · प्रयोग",
+          "question": "“मेज़ पर कुछ चावल बिखरे हैं।” “कुछ” यहाँ क्या बताता है?",
+          "option_1": "निश्चित संख्या",
+          "option_2": "अनिश्चित मात्रा",
+          "option_3": "चावल का रंग",
+          "option_4": "क्रिया का समय",
+          "correct_answer": "2",
+          "note": "यहाँ “कुछ” चावल की अनिश्चित मात्रा बताता है।",
+          "source": "https://ebooks.inflibnet.ac.in/hinp09/chapter/165/"
+        },
+        {
+          "id": "hg-41",
+          "category": "कठिन · वर्तनी",
+          "question": "“मैं इस मदद के लिए आपका ___ व्यक्त करता हूँ।” सही शब्द चुनिए।",
+          "option_1": "आभार",
+          "option_2": "आभर",
+          "option_3": "आभाड़",
+          "option_4": "आब्हार",
+          "correct_answer": "1",
+          "note": "“आभार” का अर्थ कृतज्ञता है; इसके बीच में “भा” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/आभार"
+        },
+        {
+          "id": "hg-42",
+          "category": "सबसे कठिन · वाच्य",
+          "question": "“रसोइए ने सूप बनाया।” वही काल और अर्थ रखते हुए कर्मवाच्य वाक्य कौन-सा है?",
+          "option_1": "रसोइए ने सूप नहीं बनाया।",
+          "option_2": "रसोइए द्वारा सूप बनाया जाएगा।",
+          "option_3": "रसोइए द्वारा सूप बनाया गया।",
+          "option_4": "रसोइए द्वारा सूप बनाया जाता है।",
+          "correct_answer": "3",
+          "note": "“बनाया गया” पूर्ण हुई भूतकाल की क्रिया का कर्मवाच्य रूप है।",
+          "source": "https://hindi.tiwariacademy.com/ncert-solutions/class-8/hindi/grammar/chapter-12/"
+        }
+      ]
+    }
   ]
 }
