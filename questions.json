@@ -1151,6 +1151,314 @@
           "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विश्लेषण"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "questions": [
+        {
+          "id": "hg-85",
+          "category": "आसान · वर्तनी",
+          "question": "“___ की प्रयोगशाला में छात्र काम कर रहे हैं।” सही वर्तनी चुनिए।",
+          "option_1": "विग्यान",
+          "option_2": "विजान",
+          "option_3": "विज्ञान",
+          "option_4": "विज्ञाण",
+          "correct_answer": "3",
+          "note": "“विज्ञान” में “ज्” और “ञ” का संयुक्त रूप “ज्ञ” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विज्ञान"
+        },
+        {
+          "id": "hg-86",
+          "category": "आसान · परसर्ग",
+          "question": "“चाबी दरवाज़े के पास है।” कौन-सा अंश चाबी की जगह बताता है?",
+          "option_1": "दरवाज़े के पास",
+          "option_2": "दरवाज़े जैसा",
+          "option_3": "दरवाज़े हेतु",
+          "option_4": "दरवाज़े तक",
+          "correct_answer": "1",
+          "note": "“के पास” निकटता बताता है। चाबी दरवाज़े के नज़दीक है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-3/"
+        },
+        {
+          "id": "hg-87",
+          "category": "मध्यम · वर्तनी",
+          "question": "“नए शब्द का अर्थ ___ में देखो।” सही वर्तनी कौन-सी है?",
+          "option_1": "शबदकोश",
+          "option_2": "शब्दकोस",
+          "option_3": "शबदकोस",
+          "option_4": "शब्दकोश",
+          "correct_answer": "4",
+          "note": "“शब्दकोश” में “शब्द” और “कोश” जुड़े हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/शब्दकोश"
+        },
+        {
+          "id": "hg-88",
+          "category": "मध्यम · लिंग",
+          "question": "“हाथी बड़ा है” को “हथिनी ___ है” में बदलें। सही विशेषण चुनिए।",
+          "option_1": "बड़े",
+          "option_2": "बड़ी",
+          "option_3": "बड़ा",
+          "option_4": "बड़ों",
+          "correct_answer": "2",
+          "note": "“हथिनी” स्त्रीलिंग एकवचन है, इसलिए “बड़ी” आएगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-2/"
+        },
+        {
+          "id": "hg-89",
+          "category": "कठिन · काल",
+          "question": "दो सहेलियाँ कहती हैं, “हम कल फिर ___।” ‘मिलना’ का उपयुक्त भविष्य रूप कौन-सा है?",
+          "option_1": "मिलेंगी",
+          "option_2": "मिलेंगे",
+          "option_3": "मिलती थीं",
+          "option_4": "मिल गईं",
+          "correct_answer": "1",
+          "note": "दोनों बोलने वाली स्त्रियाँ हैं, इसलिए यहाँ “मिलेंगी” सही है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-7_grammar-simple-future-tense/"
+        },
+        {
+          "id": "hg-90",
+          "category": "सबसे कठिन · वर्तनी",
+          "question": "“अस्पताल में ___ का ध्यान रखना ज़रूरी है।” सफ़ाई के अर्थ में सही शब्द चुनिए।",
+          "option_1": "स्वछता",
+          "option_2": "स्वच्छ्ता",
+          "option_3": "स्वच्छता",
+          "option_4": "स्वचछता",
+          "correct_answer": "3",
+          "note": "“स्वच्छता” में “स्व” और “च्छ” संयुक्त व्यंजन हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/स्वच्छता"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "questions": [
+        {
+          "id": "hg-91",
+          "category": "आसान · वर्तनी",
+          "question": "“हमने नए पाठ्यक्रम का ___ पढ़ा।” सूचना के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "विग्यापन",
+          "option_2": "विज्ञापन",
+          "option_3": "विज्ञापण",
+          "option_4": "विज्ञापान",
+          "correct_answer": "2",
+          "note": "“विज्ञापन” में “ज्ञा” है और अंतिम अक्षर “न” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विज्ञापन"
+        },
+        {
+          "id": "hg-92",
+          "category": "आसान · आदेश",
+          "question": "एक बच्चा छोटे भाई से “तू” कहकर बात करता है। भाई से गिलास भरने को कहने के लिए कौन-सा वाक्य ठीक है?",
+          "option_1": "तू गिलास भरोगे।",
+          "option_2": "तू गिलास भरते हो।",
+          "option_3": "तू गिलास भरेगी।",
+          "option_4": "तू गिलास भर।",
+          "correct_answer": "4",
+          "note": "“तू” के साथ इस निर्देश में “भरना” का छोटा क्रियारूप “भर” आएगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar_imperative-construction/"
+        },
+        {
+          "id": "hg-93",
+          "category": "मध्यम · वर्तनी",
+          "question": "“नियम मानने से सड़क ___ का जोखिम घटता है।” सही वर्तनी चुनिए।",
+          "option_1": "दुर्घटना",
+          "option_2": "दुघटणा",
+          "option_3": "दूघटना",
+          "option_4": "दुर्घटन",
+          "correct_answer": "1",
+          "note": "“दुर्घटना” में “र्घ” का रेफ आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दुर्घटना"
+        },
+        {
+          "id": "hg-94",
+          "category": "मध्यम · विशेषण",
+          "question": "“लंबा रास्ता” को “लंबी सड़क” लिखते समय कौन-सा शब्द विशेषण है?",
+          "option_1": "सड़क",
+          "option_2": "दोनों",
+          "option_3": "लंबी",
+          "option_4": "कोई नहीं",
+          "correct_answer": "3",
+          "note": "“लंबी” सड़क की लंबाई बताता है और “सड़क” के स्त्रीलिंग से मेल खाता है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-2/"
+        },
+        {
+          "id": "hg-95",
+          "category": "कठिन · परसर्ग",
+          "question": "“पुल ___ एक छोटी नदी बहती है।” नदी का स्थान पुल से नीचे है। सही विकल्प चुनिए।",
+          "option_1": "के ऊपर",
+          "option_2": "के नीचे",
+          "option_3": "के चारों ओर",
+          "option_4": "से आगे",
+          "correct_answer": "2",
+          "note": "“के नीचे” ऊँचाई में नीचे होने का संबंध व्यक्त करता है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-3/"
+        },
+        {
+          "id": "hg-96",
+          "category": "सबसे कठिन · वर्तनी",
+          "question": "“स्टेशन पर सबको ट्रेन की ___ थी।” सही शब्द चुनिए।",
+          "option_1": "प्रतिछा",
+          "option_2": "प्रतिक्षा",
+          "option_3": "प्रतिशा",
+          "option_4": "प्रतीक्षा",
+          "correct_answer": "4",
+          "note": "“प्रतीक्षा” में “ती” की दीर्घ ई और उसके बाद “क्ष” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रतीक्षा"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "questions": [
+        {
+          "id": "hg-97",
+          "category": "आसान · वर्तनी",
+          "question": "“बच्चे ने गलती के लिए ___ माँगी।” सही वर्तनी कौन-सी है?",
+          "option_1": "क्शमा",
+          "option_2": "क्ष्मा",
+          "option_3": "क्षमा",
+          "option_4": "क्षमां",
+          "correct_answer": "3",
+          "note": "“क्षमा” के पहले अक्षर में “क्” और “ष” मिलकर “क्ष” बनाते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/क्षमा"
+        },
+        {
+          "id": "hg-98",
+          "category": "आसान · वचन",
+          "question": "“एक कुर्सी खाली है।” पाँच के लिए सही रूप चुनिए।",
+          "option_1": "पाँच कुर्सियाँ खाली हैं।",
+          "option_2": "पाँच कुर्सी खाली है।",
+          "option_3": "पाँच कुर्सी खाली हैं।",
+          "option_4": "पाँच कुर्सियाँ खाली है।",
+          "correct_answer": "1",
+          "note": "सीधा स्त्रीलिंग बहुवचन “कुर्सियाँ” है। इसके साथ “हैं” आएगा।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar/"
+        },
+        {
+          "id": "hg-99",
+          "category": "मध्यम · वर्तनी",
+          "question": "“पहाड़ी से नदी का मनोहर ___ दिखता है।” सही रूप चुनिए।",
+          "option_1": "द्रिश्य",
+          "option_2": "दृष्य",
+          "option_3": "दृथ्य",
+          "option_4": "दृश्य",
+          "correct_answer": "4",
+          "note": "“दृश्य” में “दृ” के बाद संयुक्त व्यंजन “श्य” आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दृश्य"
+        },
+        {
+          "id": "hg-100",
+          "category": "मध्यम · काल",
+          "question": "“मोहित आज व्यस्त है, पर अगले महीने साथ ___।” ‘आना’ का सही रूप चुनिए।",
+          "option_1": "आएगी",
+          "option_2": "आएगा",
+          "option_3": "आएँगी",
+          "option_4": "आया था",
+          "correct_answer": "2",
+          "note": "एक पुरुष के लिए भविष्यकाल का तीसरे पुरुष वाला रूप “आएगा” है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-7_grammar-simple-future-tense/"
+        },
+        {
+          "id": "hg-101",
+          "category": "कठिन · लिंग",
+          "question": "“दीवार उजली है।” “उजली” की जगह “सफ़ेद” लिखने पर “सफ़ेद” में कौन-सा स्त्रीलिंग चिह्न लगाना होगा?",
+          "option_1": "कोई चिह्न नहीं",
+          "option_2": "ई की मात्रा",
+          "option_3": "आ की मात्रा",
+          "option_4": "नासिक्य चिह्न",
+          "correct_answer": "1",
+          "note": "“सफ़ेद” अपरिवर्तनीय विशेषण है। “सफ़ेद दीवार” और “सफ़ेद काग़ज़” दोनों में वही रूप रहता है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-2/"
+        },
+        {
+          "id": "hg-102",
+          "category": "सबसे कठिन · वर्तनी",
+          "question": "“समारोह में बैठने की ___ पहले से हो गई है।” सही शब्द चुनिए।",
+          "option_1": "व्यवश्था",
+          "option_2": "व्यवसथा",
+          "option_3": "व्यवस्था",
+          "option_4": "व्यवस्त्ता",
+          "correct_answer": "3",
+          "note": "“व्यवस्था” के अंत में “स्था” आता है, जिसमें “स्” और “थ” जुड़े हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/व्यवस्था"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "questions": [
+        {
+          "id": "hg-103",
+          "category": "आसान · वर्तनी",
+          "question": "“वह रोज़ ___ का अभ्यास करता है।” स्वर और लय की कला के लिए सही वर्तनी कौन-सी है?",
+          "option_1": "संगींत",
+          "option_2": "संगीत",
+          "option_3": "सन्गीत",
+          "option_4": "संगीत्",
+          "correct_answer": "2",
+          "note": "“संगीत” में अनुस्वार और “गी” की दीर्घ ई की मात्रा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/संगीत"
+        },
+        {
+          "id": "hg-104",
+          "category": "आसान · आदेश",
+          "question": "“आप” कहकर किसी अतिथि को भीतर आने का विनम्र निमंत्रण कौन-सा है?",
+          "option_1": "आप अंदर आए थे।",
+          "option_2": "आप अंदर आ गए।",
+          "option_3": "आप अंदर आ सकते थे।",
+          "option_4": "आप अंदर आइए।",
+          "correct_answer": "4",
+          "note": "“आइए” आदरसूचक अनुरोध है; बाकी वाक्य आज्ञार्थक नहीं हैं।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar_imperative-construction/"
+        },
+        {
+          "id": "hg-105",
+          "category": "मध्यम · वर्तनी",
+          "question": "“नियमित व्यायाम ___ के लिए अच्छा है।” सही शब्द चुनिए।",
+          "option_1": "स्वास्थ्य",
+          "option_2": "स्वास्थय",
+          "option_3": "स्वाथ्य",
+          "option_4": "स्वास्थ्थ",
+          "correct_answer": "1",
+          "note": "“स्वास्थ्य” में शुरुआत में “स्व” और अंत में “स्थ्य” है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/स्वास्थ्य"
+        },
+        {
+          "id": "hg-106",
+          "category": "मध्यम · लिंग",
+          "question": "“रात ठंडी थी।” संज्ञा “रात” के लिंग के बारे में क्या पता चलता है?",
+          "option_1": "यह पुल्लिंग है।",
+          "option_2": "यह दोनों लिंगों में है।",
+          "option_3": "यह स्त्रीलिंग है।",
+          "option_4": "यह संज्ञा नहीं है।",
+          "correct_answer": "3",
+          "note": "“रात” स्त्रीलिंग संज्ञा है; विशेषण “ठंडी” और क्रिया “थी” उसके साथ मेल खाते हैं।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar/"
+        },
+        {
+          "id": "hg-107",
+          "category": "कठिन · परसर्ग",
+          "question": "“बच्चों ने घर तक पैदल सफ़र किया।” “तक” किस बात की सीमा बताता है?",
+          "option_1": "चलने की रफ़्तार",
+          "option_2": "सफ़र की आख़िरी जगह",
+          "option_3": "सफ़र का कारण",
+          "option_4": "सफ़र शुरू होने का समय",
+          "correct_answer": "2",
+          "note": "“घर तक” बताता है कि पैदल सफ़र कहाँ समाप्त हुआ।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/grammar-3/"
+        },
+        {
+          "id": "hg-108",
+          "category": "सबसे कठिन · वर्तनी",
+          "question": "“मन में अपने गुरु के लिए गहरी ___ थी।” आदर के अर्थ में सही शब्द कौन-सा है?",
+          "option_1": "श्रधा",
+          "option_2": "श्रदधा",
+          "option_3": "श्रध्दा",
+          "option_4": "श्रद्धा",
+          "correct_answer": "4",
+          "note": "“श्रद्धा” में “श्र” से शुरुआत होती है और “द्” तथा “ध” जुड़कर “द्ध” बनाते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/श्रद्धा"
+        }
+      ]
     }
   ]
 }
