@@ -1459,6 +1459,160 @@
           "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/श्रद्धा"
         }
       ]
+    },
+    {
+      "date": "2027-01-05",
+      "questions": [
+        {
+          "id": "hg-109",
+          "category": "आसान · वर्तनी",
+          "question": "“गाँव में फ़सल कटने पर ___ मनाया गया।” सही वर्तनी चुनिए।",
+          "option_1": "उतसव",
+          "option_2": "उत्सव",
+          "option_3": "उत्तसव",
+          "option_4": "उछव",
+          "correct_answer": "2",
+          "note": "उत्सव में त् और स साथ आते हैं। इसका अर्थ धूमधाम से होने वाला समारोह है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/उत्सव"
+        },
+        {
+          "id": "hg-110",
+          "category": "आसान · व्याकरण",
+          "question": "“लीला अभी मंच पर नाच ___ है।” इस समय जारी क्रिया के लिए कौन-सा रूप सही है?",
+          "option_1": "वाली",
+          "option_2": "चुकी",
+          "option_3": "पाती",
+          "option_4": "रही",
+          "correct_answer": "4",
+          "note": "नाच रही है बताता है कि लीला इस समय नाच रही है। स्त्रीलिंग एकवचन के साथ रही आता है।",
+          "source": "https://tajhindi.unc.edu/2-5-present-progressive-tense/"
+        },
+        {
+          "id": "hg-111",
+          "category": "मध्यम · वर्तनी",
+          "question": "“यह ___ गेहूँ की खेती के लिए प्रसिद्ध है।” भूभाग के अर्थ में सही शब्द चुनिए।",
+          "option_1": "क्षेत्र",
+          "option_2": "छेत्र",
+          "option_3": "क्षेतर",
+          "option_4": "क्षैत्र",
+          "correct_answer": "1",
+          "note": "क्षेत्र में शुरुआत में क्ष और अंत में त्र आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/क्षेत्र"
+        },
+        {
+          "id": "hg-112",
+          "category": "मध्यम · व्याकरण",
+          "question": "“वाहन रोकने का फ़ैसला करना पड़ा।” इसमें निर्णय लेने के अर्थ वाला संज्ञा–क्रिया समूह कौन-सा है?",
+          "option_1": "वाहन रोकने का",
+          "option_2": "रोकने का",
+          "option_3": "फ़ैसला करना",
+          "option_4": "पड़ा",
+          "correct_answer": "3",
+          "note": "फ़ैसला संज्ञा है और करना क्रिया है। दोनों साथ मिलकर निर्णय लेने का अर्थ देते हैं।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-degrees-of-adjective/"
+        },
+        {
+          "id": "hg-113",
+          "category": "कठिन · वर्तनी",
+          "question": "“कोच ने खिलाड़ियों को ___ दिया।” हौसला बढ़ाने के अर्थ में सही शब्द चुनिए।",
+          "option_1": "प्रोतसाहन",
+          "option_2": "प्रोत्साहन",
+          "option_3": "प्रोत्साहान",
+          "option_4": "प्रौत्साहन",
+          "correct_answer": "2",
+          "note": "प्रोत्साहन की शुरुआत प्रो से होती है और उसके बाद त्स आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/proficient/हिम्मत%20आफ़ज़ाई"
+        },
+        {
+          "id": "hg-114",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“___ कल अनुपस्थित था, वह आज मुझसे मिले।” सही संबंधवाचक सर्वनाम चुनिए।",
+          "option_1": "जिसके लिए",
+          "option_2": "जिस किसी से",
+          "option_3": "जिसका नाम",
+          "option_4": "जो",
+          "correct_answer": "4",
+          "note": "जो अनुपस्थित था में जो उपवाक्य का कर्ता है। मुख्य वाक्य का वह उसी व्यक्ति को बताता है।",
+          "source": "https://open.lib.umn.edu/hindiurdu/chapter/grammar-notes-9-2-relative-correlative-construction/"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "questions": [
+        {
+          "id": "hg-115",
+          "category": "आसान · वर्तनी",
+          "question": "“छात्रों ने विज्ञान की कक्षा में एक छोटा ___ किया।” सही वर्तनी चुनिए।",
+          "option_1": "प्रयॉग",
+          "option_2": "परयोग",
+          "option_3": "प्रयोग",
+          "option_4": "प्रयौग",
+          "correct_answer": "3",
+          "note": "मानक रूप प्रयोग है। इसमें प्र के बाद य और ओ की मात्रा आती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रयोग"
+        },
+        {
+          "id": "hg-116",
+          "category": "आसान · व्याकरण",
+          "question": "“हम घर लौट गए ___ दुकान बंद थी।” दुकान बंद होना लौटने का कारण था। सही शब्द चुनिए।",
+          "option_1": "क्योंकि",
+          "option_2": "ताकि",
+          "option_3": "फिर भी",
+          "option_4": "जबकि",
+          "correct_answer": "1",
+          "note": "क्योंकि के बाद लौटने का कारण बताया गया है।",
+          "source": "https://dictionary.cambridge.org/us/dictionary/english-hindi/because"
+        },
+        {
+          "id": "hg-117",
+          "category": "मध्यम · वर्तनी",
+          "question": "“रिपोर्ट के लिए ___ जानकारी चाहिए।” भरोसेमंद के अर्थ में सही शब्द चुनिए।",
+          "option_1": "विशवसनीय",
+          "option_2": "विश्वसनिय",
+          "option_3": "विश्वषनीय",
+          "option_4": "विश्वसनीय",
+          "correct_answer": "4",
+          "note": "भरोसेमंद के अर्थ में विश्वसनीय मानक रूप है। इसमें श्व के बाद स आता है और नी में ई की मात्रा है।",
+          "source": "https://www.collinsdictionary.com/dictionary/hindi-english/%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B8%E0%A4%A8%E0%A5%80%E0%A4%AF"
+        },
+        {
+          "id": "hg-118",
+          "category": "मध्यम · व्याकरण",
+          "question": "नीरा पहले पत्र लिखती है, फिर डाकघर जाती है। इन दोनों क्रियाओं को उसी क्रम में जोड़ने वाला वाक्य चुनिए।",
+          "option_1": "नीरा डाकघर जाकर लिखती है।",
+          "option_2": "नीरा पत्र लिखकर फिर डाकघर जाती है।",
+          "option_3": "नीरा पत्र लिखते हुए डाकघर गई।",
+          "option_4": "नीरा पत्र लिखने डाकघर जाती है।",
+          "correct_answer": "2",
+          "note": "लिखकर बताता है कि पत्र लिखने का काम डाकघर जाने से पहले हुआ।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-%e0%a4%95%e0%a4%b0-construction/"
+        },
+        {
+          "id": "hg-119",
+          "category": "कठिन · वर्तनी",
+          "question": "“टीम ने नई दवा पर ___ शुरू किया।” व्यवस्थित शोध के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "अनुसंधान",
+          "option_2": "अनूसंधान",
+          "option_3": "अनुसंधाण",
+          "option_4": "अनुसंधान्",
+          "correct_answer": "1",
+          "note": "मानक रूप अनुसंधान में अनु का उ ह्रस्व है और अंत में हलंत के बिना न आता है।",
+          "source": "https://www.rekhtadictionary.com/meaning-of-anusandhaan?lang=hi"
+        },
+        {
+          "id": "hg-120",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“ईश्वर करे कि सारे बच्चे सुरक्षित ___।” कामना व्यक्त करने वाला सही रूप चुनिए।",
+          "option_1": "लौटा",
+          "option_2": "लौटता है",
+          "option_3": "लौट सकें",
+          "option_4": "लौट चुका है",
+          "correct_answer": "3",
+          "note": "लौट सकें कामना व्यक्त करता है। सकें बहुवचन बच्चे के लिए संभावनार्थक रूप है।",
+          "source": "https://openbooks.lib.msu.edu/basichindi/chapter/chapter-8_grammar-subjunctive/"
+        }
+      ]
     }
   ]
 }
