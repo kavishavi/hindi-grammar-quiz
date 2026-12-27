@@ -1767,6 +1767,160 @@
           "source": "https://hi.wikipedia.org/wiki/सन्धि_(व्याकरण)"
         }
       ]
+    },
+    {
+      "date": "2027-01-09",
+      "questions": [
+        {
+          "id": "hg-133",
+          "category": "आसान · वर्तनी",
+          "question": "“हर ___ को समय पर विद्यालय पहुँचना चाहिए।” पढ़ने वाले के लिए सही शब्द चुनिए।",
+          "option_1": "विध्यार्थी",
+          "option_2": "विद्यार्थी",
+          "option_3": "विद्यार्थि",
+          "option_4": "विद्यारथी",
+          "correct_answer": "2",
+          "note": "सही रूप विद्यार्थी है। इसमें द् और य साथ आते हैं और अंत में बड़ी ई की मात्रा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विद्यार्थी"
+        },
+        {
+          "id": "hg-134",
+          "category": "आसान · व्याकरण",
+          "question": "“मैं कल दिल्ली जाऊँगा।” इसमें “मैं” कौन-सा पुरुषवाचक सर्वनाम है?",
+          "option_1": "मध्यम पुरुष",
+          "option_2": "अन्य पुरुष",
+          "option_3": "प्रथम पुरुष",
+          "option_4": "उत्तम पुरुष",
+          "correct_answer": "4",
+          "note": "बोलने वाला अपने लिए “मैं” कहता है, इसलिए यह उत्तम पुरुष है।",
+          "source": "https://hi.wikipedia.org/wiki/सर्वनाम"
+        },
+        {
+          "id": "hg-135",
+          "category": "मध्यम · वर्तनी",
+          "question": "“घर आए ___ का स्वागत करना चाहिए।” मेहमान के लिए सही शब्द चुनिए।",
+          "option_1": "अतिथि",
+          "option_2": "अतिथी",
+          "option_3": "अतीथि",
+          "option_4": "अतिथ",
+          "correct_answer": "1",
+          "note": "सही रूप अतिथि है। त और थ दोनों पर छोटी इ की मात्रा लगती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/अतिथि"
+        },
+        {
+          "id": "hg-136",
+          "category": "मध्यम · व्याकरण",
+          "question": "“अनुशासन” शब्द में कौन-सा उपसर्ग है?",
+          "option_1": "अन",
+          "option_2": "अति",
+          "option_3": "अनु",
+          "option_4": "अभि",
+          "correct_answer": "3",
+          "note": "अनुशासन, अनु उपसर्ग और शासन शब्द से बना है।",
+          "source": "https://hi.wikipedia.org/wiki/उपसर्ग"
+        },
+        {
+          "id": "hg-137",
+          "category": "कठिन · वर्तनी",
+          "question": "“सुबह की धूप में महल ___ दिख रहा था।” चमकदार के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "उज्वल",
+          "option_2": "उज्ज्वल",
+          "option_3": "उज्जवल",
+          "option_4": "उज्ज्वळ",
+          "correct_answer": "2",
+          "note": "मानक रूप उज्ज्वल है। इसमें दो ज आधे आते हैं, फिर व।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/उज्ज्वल"
+        },
+        {
+          "id": "hg-138",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“लड़कपन” शब्द में कौन-सा प्रत्यय लगा है?",
+          "option_1": "कपन",
+          "option_2": "अपन",
+          "option_3": "इपन",
+          "option_4": "पन",
+          "correct_answer": "4",
+          "note": "लड़का शब्द में पन प्रत्यय जुड़कर लड़कपन बनता है, जो एक अवस्था बताता है।",
+          "source": "https://hi.wikipedia.org/wiki/प्रत्यय"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "questions": [
+        {
+          "id": "hg-139",
+          "category": "आसान · वर्तनी",
+          "question": "“महादेवी वर्मा प्रसिद्ध ___ थीं।” कविता लिखने वाली महिला के लिए सही शब्द चुनिए।",
+          "option_1": "कवियत्री",
+          "option_2": "कवयत्री",
+          "option_3": "कवयित्री",
+          "option_4": "कवयित्रि",
+          "correct_answer": "3",
+          "note": "सही रूप कवयित्री है। कव के बाद यि और फिर त्री आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/कवयित्री"
+        },
+        {
+          "id": "hg-140",
+          "category": "आसान · व्याकरण",
+          "question": "“मोहन पढ़ता है।” में “मोहन” की जगह “गीता” रखें। सही वाक्य कौन-सा है?",
+          "option_1": "गीता पढ़ती है।",
+          "option_2": "गीता पढ़ता है।",
+          "option_3": "गीता पढ़ते हैं।",
+          "option_4": "गीता पढ़ता हूँ।",
+          "correct_answer": "1",
+          "note": "गीता स्त्रीलिंग नाम है, इसलिए क्रिया का रूप “पढ़ती है” होगा।",
+          "source": "https://hi.wikipedia.org/wiki/लिंग_(व्याकरण)"
+        },
+        {
+          "id": "hg-141",
+          "category": "मध्यम · वर्तनी",
+          "question": "“ऐसी ___ में धैर्य रखना ज़रूरी है।” हालात के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "परिस्थिती",
+          "option_2": "परीस्थिति",
+          "option_3": "परिस्तिथि",
+          "option_4": "परिस्थिति",
+          "correct_answer": "4",
+          "note": "सही रूप परिस्थिति है। प के बाद रि, फिर स्थि और ति आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/परिस्थिति"
+        },
+        {
+          "id": "hg-142",
+          "category": "मध्यम · व्याकरण",
+          "question": "“पंकज” किस शब्द का पर्यायवाची है?",
+          "option_1": "कीचड़",
+          "option_2": "कमल",
+          "option_3": "तालाब",
+          "option_4": "बादल",
+          "correct_answer": "2",
+          "note": "पंकज का अर्थ है कीचड़ में जन्म लेने वाला, यानी कमल।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/कमल"
+        },
+        {
+          "id": "hg-143",
+          "category": "कठिन · वर्तनी",
+          "question": "“पूजा की सारी ___ थाली में रखी है।” सामान के अर्थ में सही शब्द चुनिए।",
+          "option_1": "सामग्री",
+          "option_2": "सामग्रि",
+          "option_3": "सामिग्री",
+          "option_4": "सामगरी",
+          "correct_answer": "1",
+          "note": "सही रूप सामग्री है। ग के साथ र जुड़ता है और अंत में बड़ी ई की मात्रा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/सामग्री"
+        },
+        {
+          "id": "hg-144",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "वीर रस का स्थायी भाव कौन-सा है?",
+          "option_1": "क्रोध",
+          "option_2": "विस्मय",
+          "option_3": "उत्साह",
+          "option_4": "शोक",
+          "correct_answer": "3",
+          "note": "वीर रस का स्थायी भाव उत्साह है। क्रोध रौद्र रस का स्थायी भाव है।",
+          "source": "https://hi.wikipedia.org/wiki/रस_(काव्य_शास्त्र)"
+        }
+      ]
     }
   ]
 }
