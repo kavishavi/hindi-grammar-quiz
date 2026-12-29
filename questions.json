@@ -1921,6 +1921,160 @@
           "source": "https://hi.wikipedia.org/wiki/रस_(काव्य_शास्त्र)"
         }
       ]
+    },
+    {
+      "date": "2027-01-11",
+      "questions": [
+        {
+          "id": "hg-145",
+          "category": "आसान · वर्तनी",
+          "question": "“कक्षा में ___ ने नया पाठ पढ़ाया।” पढ़ाने वाले के लिए सही शब्द चुनिए।",
+          "option_1": "अध्यपाक",
+          "option_2": "अध्यापक",
+          "option_3": "अधयापक",
+          "option_4": "अध्यापाक",
+          "correct_answer": "2",
+          "note": "सही रूप अध्यापक है। ध् और य साथ आते हैं और प के साथ आ की मात्रा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/अध्यापक"
+        },
+        {
+          "id": "hg-146",
+          "category": "आसान · व्याकरण",
+          "question": "“दिन” का विलोम शब्द कौन-सा है?",
+          "option_1": "सुबह",
+          "option_2": "दोपहर",
+          "option_3": "शाम",
+          "option_4": "रात",
+          "correct_answer": "4",
+          "note": "दिन का उलटा अर्थ देने वाला शब्द रात है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दिन"
+        },
+        {
+          "id": "hg-147",
+          "category": "मध्यम · वर्तनी",
+          "question": "“पहाड़ों पर ___ का सुंदर रूप दिखता है।” कुदरत के अर्थ में सही शब्द चुनिए।",
+          "option_1": "प्रकृति",
+          "option_2": "प्रक्रति",
+          "option_3": "प्रकृती",
+          "option_4": "परकृति",
+          "correct_answer": "1",
+          "note": "सही रूप प्रकृति है। क पर ऋ की मात्रा और त पर छोटी इ लगती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रकृति"
+        },
+        {
+          "id": "hg-148",
+          "category": "मध्यम · व्याकरण",
+          "question": "“पुस्तक” का बहुवचन क्या है?",
+          "option_1": "पुस्तकों ने",
+          "option_2": "पुस्तकाएँ",
+          "option_3": "पुस्तकें",
+          "option_4": "पुस्तकीयाँ",
+          "correct_answer": "3",
+          "note": "पुस्तक स्त्रीलिंग शब्द है, इसका बहुवचन पुस्तकें है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/पुस्तक"
+        },
+        {
+          "id": "hg-149",
+          "category": "कठिन · वर्तनी",
+          "question": "“दीवाली रोशनी का ___ है।” पर्व के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "त्योहर",
+          "option_2": "त्योहार",
+          "option_3": "तयोहार",
+          "option_4": "त्यौहर",
+          "correct_answer": "2",
+          "note": "मानक रूप त्योहार है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/त्योहार"
+        },
+        {
+          "id": "hg-150",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“जल” का पर्यायवाची शब्द कौन-सा है?",
+          "option_1": "अनल",
+          "option_2": "पवन",
+          "option_3": "आकाश",
+          "option_4": "पानी",
+          "correct_answer": "4",
+          "note": "जल और पानी एक ही अर्थ वाले शब्द हैं। अनल आग को कहते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/पानी"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "questions": [
+        {
+          "id": "hg-151",
+          "category": "आसान · वर्तनी",
+          "question": "“वह दुकानदार बहुत ___ है।” जो बेईमानी न करे, उसके लिए सही शब्द चुनिए।",
+          "option_1": "इमानदार",
+          "option_2": "ईमानदर",
+          "option_3": "ईमानदार",
+          "option_4": "ईमान्दार",
+          "correct_answer": "3",
+          "note": "सही रूप ईमानदार है। शुरू में बड़ी ई आती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/ईमानदार"
+        },
+        {
+          "id": "hg-152",
+          "category": "आसान · व्याकरण",
+          "question": "“जो कभी न मरे” के लिए एक शब्द क्या है?",
+          "option_1": "अमर",
+          "option_2": "अजेय",
+          "option_3": "अनंत",
+          "option_4": "अटूट",
+          "correct_answer": "1",
+          "note": "जिसकी मृत्यु न हो, उसे अमर कहते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/अमर"
+        },
+        {
+          "id": "hg-153",
+          "category": "मध्यम · वर्तनी",
+          "question": "“उनके ___ में सादगी झलकती है।” शख़्सियत के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "व्यक्तित्त",
+          "option_2": "व्यक्तत्व",
+          "option_3": "वयक्तित्व",
+          "option_4": "व्यक्तित्व",
+          "correct_answer": "4",
+          "note": "सही रूप व्यक्तित्व है, यानी व्यक्ति में त्व जोड़कर बना शब्द।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/व्यक्तित्व"
+        },
+        {
+          "id": "hg-154",
+          "category": "मध्यम · व्याकरण",
+          "question": "“भारत” किस प्रकार की संज्ञा है?",
+          "option_1": "जातिवाचक",
+          "option_2": "व्यक्तिवाचक",
+          "option_3": "भाववाचक",
+          "option_4": "द्रव्यवाचक",
+          "correct_answer": "2",
+          "note": "भारत एक विशेष देश का नाम है, इसलिए यह व्यक्तिवाचक संज्ञा है।",
+          "source": "https://hi.wikipedia.org/wiki/संज्ञा_और_उसके_भेद"
+        },
+        {
+          "id": "hg-155",
+          "category": "कठिन · वर्तनी",
+          "question": "“सड़क पर चलते समय ___ रखनी चाहिए।” सतर्कता के अर्थ में सही शब्द चुनिए।",
+          "option_1": "सावधानी",
+          "option_2": "सावधनी",
+          "option_3": "सावधानि",
+          "option_4": "साबधानी",
+          "correct_answer": "1",
+          "note": "सही रूप सावधानी है। व के साथ आ और अंत में बड़ी ई की मात्रा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/सावधानी"
+        },
+        {
+          "id": "hg-156",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“हरि पद कोमल कमल से” में कौन-सा अलंकार है?",
+          "option_1": "रूपक",
+          "option_2": "यमक",
+          "option_3": "उपमा",
+          "option_4": "श्लेष",
+          "correct_answer": "3",
+          "note": "हरि के चरणों की कोमलता की तुलना “से” शब्द के द्वारा कमल से की गई है, इसलिए यह उपमा अलंकार है।",
+          "source": "https://hi.wikipedia.org/wiki/उपमा_अलंकार"
+        }
+      ]
     }
   ]
 }
