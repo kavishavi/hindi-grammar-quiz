@@ -2075,6 +2075,160 @@
           "source": "https://hi.wikipedia.org/wiki/उपमा_अलंकार"
         }
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "questions": [
+        {
+          "id": "hg-157",
+          "category": "आसान · वर्तनी",
+          "question": "“बीमार को समय पर ___ लेनी चाहिए।” दवा के अर्थ में सही शब्द चुनिए।",
+          "option_1": "औषधी",
+          "option_2": "औषधि",
+          "option_3": "ओषधी",
+          "option_4": "औशधि",
+          "correct_answer": "2",
+          "note": "सही रूप औषधि है। इसमें ष आता है और ध पर छोटी इ की मात्रा लगती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/औषधि"
+        },
+        {
+          "id": "hg-158",
+          "category": "आसान · व्याकरण",
+          "question": "“सूरज” का पर्यायवाची शब्द कौन-सा है?",
+          "option_1": "शशि",
+          "option_2": "निशा",
+          "option_3": "अंबु",
+          "option_4": "रवि",
+          "correct_answer": "4",
+          "note": "रवि और सूरज दोनों सूर्य के नाम हैं। शशि चाँद को कहते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/सूरज"
+        },
+        {
+          "id": "hg-159",
+          "category": "मध्यम · वर्तनी",
+          "question": "“दादी हमें ___ की कहानियाँ सुनाती हैं।” राम-कथा वाले ग्रंथ का सही नाम चुनिए।",
+          "option_1": "रामायण",
+          "option_2": "रामायन",
+          "option_3": "रामयण",
+          "option_4": "रामाएण",
+          "correct_answer": "1",
+          "note": "सही रूप रामायण है, अंत में ण आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/रामायण"
+        },
+        {
+          "id": "hg-160",
+          "category": "मध्यम · व्याकरण",
+          "question": "“ऊँचा” का विलोम शब्द कौन-सा है?",
+          "option_1": "लंबा",
+          "option_2": "गहरा",
+          "option_3": "नीचा",
+          "option_4": "चौड़ा",
+          "correct_answer": "3",
+          "note": "ऊँचा का उलटा अर्थ नीचा से मिलता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/ऊँचा"
+        },
+        {
+          "id": "hg-161",
+          "category": "कठिन · वर्तनी",
+          "question": "“वह बहुत ___ है और सबकी मदद करता है।” दया रखने वाले के लिए सही शब्द चुनिए।",
+          "option_1": "दयालू",
+          "option_2": "दयालु",
+          "option_3": "दयलु",
+          "option_4": "दायालु",
+          "correct_answer": "2",
+          "note": "सही रूप दयालु है। अंत में ल पर छोटे उ की मात्रा लगती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/दयालु"
+        },
+        {
+          "id": "hg-162",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“काली घटा का घमंड घटा” में कौन-सा अलंकार है?",
+          "option_1": "उपमा",
+          "option_2": "रूपक",
+          "option_3": "अतिशयोक्ति",
+          "option_4": "यमक",
+          "correct_answer": "4",
+          "note": "“घटा” दो बार आया है और दोनों बार अर्थ अलग है, बादल और कम होना। इसलिए यह यमक है।",
+          "source": "https://hi.wikipedia.org/wiki/यमक_अलंकार"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "questions": [
+        {
+          "id": "hg-163",
+          "category": "आसान · वर्तनी",
+          "question": "“हर बच्चे की अपनी ___ होती है।” इच्छा के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "आकांशा",
+          "option_2": "अकांशा",
+          "option_3": "आकांक्षा",
+          "option_4": "आकाँछा",
+          "correct_answer": "3",
+          "note": "सही रूप आकांक्षा है। क के बाद क्ष आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/आकांक्षा"
+        },
+        {
+          "id": "hg-164",
+          "category": "आसान · व्याकरण",
+          "question": "“दरवाज़े पर कौन खड़ा है?” में “कौन” किस प्रकार का सर्वनाम है?",
+          "option_1": "प्रश्नवाचक",
+          "option_2": "निजवाचक",
+          "option_3": "संबंधवाचक",
+          "option_4": "निश्चयवाचक",
+          "correct_answer": "1",
+          "note": "“कौन” से सवाल पूछा गया है, इसलिए यह प्रश्नवाचक सर्वनाम है।",
+          "source": "https://hi.wikipedia.org/wiki/सर्वनाम"
+        },
+        {
+          "id": "hg-165",
+          "category": "मध्यम · वर्तनी",
+          "question": "“अधिकारी ने काम का ___ किया।” बारीकी से जाँचने के अर्थ में सही शब्द चुनिए।",
+          "option_1": "निरिक्षण",
+          "option_2": "नीरीक्षण",
+          "option_3": "निरीक्षन",
+          "option_4": "निरीक्षण",
+          "correct_answer": "4",
+          "note": "सही रूप निरीक्षण है। र पर बड़ी ई और अंत में ण आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/निरीक्षण"
+        },
+        {
+          "id": "hg-166",
+          "category": "मध्यम · व्याकरण",
+          "question": "“थोड़ा पानी” में “थोड़ा” कौन-सा विशेषण है?",
+          "option_1": "संख्यावाचक",
+          "option_2": "परिमाणवाचक",
+          "option_3": "सार्वनामिक",
+          "option_4": "व्यक्तिवाचक",
+          "correct_answer": "2",
+          "note": "थोड़ा पानी की मात्रा बताता है, इसलिए यह परिमाणवाचक विशेषण है।",
+          "source": "https://hi.wikipedia.org/wiki/विशेषण"
+        },
+        {
+          "id": "hg-167",
+          "category": "कठिन · वर्तनी",
+          "question": "“भीष्म अपनी ___ पर अटल रहे।” पक्के निश्चय के अर्थ में सही वर्तनी चुनिए।",
+          "option_1": "प्रतिज्ञा",
+          "option_2": "प्रतिग्या",
+          "option_3": "प्रतीज्ञा",
+          "option_4": "प्रतिज्या",
+          "correct_answer": "1",
+          "note": "सही रूप प्रतिज्ञा है, अंत में ज्ञा आता है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/प्रतिज्ञा"
+        },
+        {
+          "id": "hg-168",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“पेड़ से पत्ता गिरा।” में “से” किस कारक का चिह्न है?",
+          "option_1": "करण",
+          "option_2": "संप्रदान",
+          "option_3": "अपादान",
+          "option_4": "कर्ता",
+          "correct_answer": "3",
+          "note": "पत्ता पेड़ से अलग हुआ है। अलग होने के अर्थ में “से” अपादान कारक का चिह्न है।",
+          "source": "https://hi.wikipedia.org/wiki/कारक"
+        }
+      ]
     }
   ]
 }
