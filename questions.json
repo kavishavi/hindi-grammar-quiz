@@ -2229,6 +2229,160 @@
           "source": "https://hi.wikipedia.org/wiki/कारक"
         }
       ]
+    },
+    {
+      "date": "2027-01-15",
+      "questions": [
+        {
+          "id": "hg-169",
+          "category": "आसान · वर्तनी",
+          "question": "“हमें बड़ों का ___ करना चाहिए।” आदर के अर्थ में सही शब्द चुनिए।",
+          "option_1": "सन्मान",
+          "option_2": "सम्मान",
+          "option_3": "सम्मन",
+          "option_4": "सनमान",
+          "correct_answer": "2",
+          "note": "आदर के अर्थ में सही शब्द सम्मान है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/सम्मान"
+        },
+        {
+          "id": "hg-170",
+          "category": "आसान · व्याकरण",
+          "question": "“त्योहार” का पर्यायवाची शब्द कौन-सा है?",
+          "option_1": "उपवास",
+          "option_2": "सहभोज",
+          "option_3": "जुलूस",
+          "option_4": "पर्व",
+          "correct_answer": "4",
+          "note": "पर्व और त्योहार दोनों का अर्थ उत्सव का बड़ा दिन है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/त्योहार"
+        },
+        {
+          "id": "hg-171",
+          "category": "मध्यम · वर्तनी",
+          "question": "“आज का ___ बहुत सुहावना है।” सही वर्तनी वाला शब्द चुनिए।",
+          "option_1": "मौसम",
+          "option_2": "मोसम",
+          "option_3": "मौशम",
+          "option_4": "मौसंम",
+          "correct_answer": "1",
+          "note": "सही रूप मौसम है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/मौसम"
+        },
+        {
+          "id": "hg-172",
+          "category": "मध्यम · व्याकरण",
+          "question": "“विश्वास” का विलोम शब्द कौन-सा है?",
+          "option_1": "भरोसा",
+          "option_2": "श्रद्धा",
+          "option_3": "अविश्वास",
+          "option_4": "सहारा",
+          "correct_answer": "3",
+          "note": "विश्वास का उलटा अर्थ अविश्वास है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विश्वास"
+        },
+        {
+          "id": "hg-173",
+          "category": "कठिन · वर्तनी",
+          "question": "“कवि की ___ बहुत ऊँची थी।” मन में नई बात रचने की शक्ति के लिए सही शब्द चुनिए।",
+          "option_1": "कलपना",
+          "option_2": "कल्पना",
+          "option_3": "कल्पणा",
+          "option_4": "कल्प्ना",
+          "correct_answer": "2",
+          "note": "सही रूप कल्पना है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/कल्पना"
+        },
+        {
+          "id": "hg-174",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“चरन कमल बंदउँ हरिराई” में कौन-सा अलंकार है?",
+          "option_1": "उपमा",
+          "option_2": "अतिशयोक्ति",
+          "option_3": "श्लेष",
+          "option_4": "रूपक",
+          "correct_answer": "4",
+          "note": "यहाँ चरणों को सीधे कमल कहा गया है, इसलिए रूपक अलंकार है।",
+          "source": "https://hi.wikipedia.org/wiki/रूपक_अलंकार"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "questions": [
+        {
+          "id": "hg-175",
+          "category": "आसान · वर्तनी",
+          "question": "“रोज़ ___ करने से शरीर स्वस्थ रहता है।” कसरत के अर्थ में सही शब्द चुनिए।",
+          "option_1": "व्यायम",
+          "option_2": "ब्यायाम",
+          "option_3": "व्यायाम",
+          "option_4": "वयायाम",
+          "correct_answer": "3",
+          "note": "सही रूप व्यायाम है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/व्यायाम"
+        },
+        {
+          "id": "hg-176",
+          "category": "आसान · व्याकरण",
+          "question": "“भारत में कई ___ बहती हैं।” सही बहुवचन रूप चुनिए।",
+          "option_1": "नदियाँ",
+          "option_2": "नदियों",
+          "option_3": "नदीयाँ",
+          "option_4": "नदी",
+          "correct_answer": "1",
+          "note": "इस वाक्य में नदी का बहुवचन नदियाँ है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/नदी"
+        },
+        {
+          "id": "hg-177",
+          "category": "मध्यम · वर्तनी",
+          "question": "“विद्यालय में आज ___ समारोह है।” साल में एक बार होने वाले के लिए सही शब्द चुनिए।",
+          "option_1": "वार्षीक",
+          "option_2": "वारषिक",
+          "option_3": "वार्शिकी",
+          "option_4": "वार्षिक",
+          "correct_answer": "4",
+          "note": "सही रूप वार्षिक है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/वार्षिक"
+        },
+        {
+          "id": "hg-178",
+          "category": "मध्यम · व्याकरण",
+          "question": "“राधा धीरे-धीरे चलती है।” में “धीरे-धीरे” क्या है?",
+          "option_1": "विशेषण",
+          "option_2": "क्रिया-विशेषण",
+          "option_3": "सर्वनाम",
+          "option_4": "संज्ञा",
+          "correct_answer": "2",
+          "note": "यह शब्द बताता है कि चलने की क्रिया कैसे हो रही है।",
+          "source": "https://hi.wikipedia.org/wiki/क्रिया_विशेषण"
+        },
+        {
+          "id": "hg-179",
+          "category": "कठिन · वर्तनी",
+          "question": "“गांधी जी सत्य और ___ के पुजारी थे।” सही वर्तनी चुनिए।",
+          "option_1": "अहिंसा",
+          "option_2": "अंहिसा",
+          "option_3": "अहींसा",
+          "option_4": "अहिन्शा",
+          "correct_answer": "1",
+          "note": "सही रूप अहिंसा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/अहिंसा"
+        },
+        {
+          "id": "hg-180",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“राजपुत्र” शब्द में कौन-सा समास है?",
+          "option_1": "द्वंद्व",
+          "option_2": "द्विगु",
+          "option_3": "तत्पुरुष",
+          "option_4": "अव्ययीभाव",
+          "correct_answer": "3",
+          "note": "राजपुत्र का विग्रह है राजा का पुत्र, इसलिए यह तत्पुरुष समास है।",
+          "source": "https://hi.wikipedia.org/wiki/समास"
+        }
+      ]
     }
   ]
 }
