@@ -2383,6 +2383,160 @@
           "source": "https://hi.wikipedia.org/wiki/समास"
         }
       ]
+    },
+    {
+      "date": "2027-01-17",
+      "questions": [
+        {
+          "id": "hg-181",
+          "category": "आसान · वर्तनी",
+          "question": "“___ सूरज के चारों ओर घूमती है।” हमारे ग्रह के लिए सही शब्द चुनिए।",
+          "option_1": "पृथवी",
+          "option_2": "पृथ्वी",
+          "option_3": "प्रथ्वी",
+          "option_4": "पिरथवी",
+          "correct_answer": "2",
+          "note": "सही रूप पृथ्वी है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/पृथ्वी"
+        },
+        {
+          "id": "hg-182",
+          "category": "आसान · व्याकरण",
+          "question": "इनमें से कौन-सा शब्द “आकाश” का पर्यायवाची है?",
+          "option_1": "भूमि",
+          "option_2": "सागर",
+          "option_3": "पर्वत",
+          "option_4": "गगन",
+          "correct_answer": "4",
+          "note": "गगन और आकाश एक ही अर्थ वाले शब्द हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/आकाश"
+        },
+        {
+          "id": "hg-183",
+          "category": "मध्यम · वर्तनी",
+          "question": "“गुरु से ___ पाकर शिष्य आगे बढ़ा।” ज्ञान के अर्थ में सही शब्द चुनिए।",
+          "option_1": "विद्या",
+          "option_2": "विध्या",
+          "option_3": "विदया",
+          "option_4": "वीद्या",
+          "correct_answer": "1",
+          "note": "सही रूप विद्या है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/विद्या"
+        },
+        {
+          "id": "hg-184",
+          "category": "मध्यम · व्याकरण",
+          "question": "“आशा” का विलोम शब्द चुनिए।",
+          "option_1": "इच्छा",
+          "option_2": "उम्मीद",
+          "option_3": "निराशा",
+          "option_4": "अभिलाषा",
+          "correct_answer": "3",
+          "note": "आशा का उलटा भाव निराशा है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/आशा"
+        },
+        {
+          "id": "hg-185",
+          "category": "कठिन · वर्तनी",
+          "question": "किसी विवाहित महिला के नाम से पहले लगने वाला सही आदरसूचक शब्द चुनिए।",
+          "option_1": "श्रीमति",
+          "option_2": "श्रीमती",
+          "option_3": "श्रीमत्ति",
+          "option_4": "शीरमती",
+          "correct_answer": "2",
+          "note": "सही रूप श्रीमती है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/श्रीमती"
+        },
+        {
+          "id": "hg-186",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“चारु चन्द्र की चंचल किरणें” में मुख्य रूप से कौन-सा अलंकार है?",
+          "option_1": "रूपक",
+          "option_2": "उपमा",
+          "option_3": "श्लेष",
+          "option_4": "अनुप्रास",
+          "correct_answer": "4",
+          "note": "इस पंक्ति में “च” वर्ण बार-बार आता है, इसलिए अनुप्रास अलंकार है।",
+          "source": "https://hi.wikipedia.org/wiki/अनुप्रास_अलंकार"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "questions": [
+        {
+          "id": "hg-187",
+          "category": "आसान · वर्तनी",
+          "question": "“जंगल में एक ___ तपस्या कर रहे थे।” सही वर्तनी चुनिए।",
+          "option_1": "रिषी",
+          "option_2": "ऋषी",
+          "option_3": "ऋषि",
+          "option_4": "रिशि",
+          "correct_answer": "3",
+          "note": "सही रूप ऋषि है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/ऋषि"
+        },
+        {
+          "id": "hg-188",
+          "category": "आसान · व्याकरण",
+          "question": "“शेर” का स्त्रीलिंग रूप कौन-सा है?",
+          "option_1": "शेरनी",
+          "option_2": "शेरी",
+          "option_3": "शेरा",
+          "option_4": "शेरन",
+          "correct_answer": "1",
+          "note": "शेर का स्त्रीलिंग शेरनी है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/शेरनी"
+        },
+        {
+          "id": "hg-189",
+          "category": "मध्यम · वर्तनी",
+          "question": "“मुश्किल समय में ___ से काम लेना चाहिए।” समझ के अर्थ में सही शब्द चुनिए।",
+          "option_1": "बुधि",
+          "option_2": "बुद्धी",
+          "option_3": "बुध्दी",
+          "option_4": "बुद्धि",
+          "correct_answer": "4",
+          "note": "सही रूप बुद्धि है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/बुद्धि"
+        },
+        {
+          "id": "hg-190",
+          "category": "मध्यम · व्याकरण",
+          "question": "“जिसका कोई आकार न हो” के लिए एक शब्द चुनिए।",
+          "option_1": "साकार",
+          "option_2": "निराकार",
+          "option_3": "निर्विकार",
+          "option_4": "निरर्थक",
+          "correct_answer": "2",
+          "note": "जिसका कोई आकार न हो, उसे निराकार कहते हैं।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/निराकार"
+        },
+        {
+          "id": "hg-191",
+          "category": "कठिन · वर्तनी",
+          "question": "“हमें ___ पानी पीना चाहिए।” साफ़ के अर्थ में सही शब्द चुनिए।",
+          "option_1": "शुद्ध",
+          "option_2": "शुध",
+          "option_3": "शुद्द",
+          "option_4": "शूद्ध",
+          "correct_answer": "1",
+          "note": "सही रूप शुद्ध है।",
+          "source": "https://www.cfilt.iitb.ac.in/hindishabdamitra/beginner/शुद्ध"
+        },
+        {
+          "id": "hg-192",
+          "category": "सबसे कठिन · व्याकरण",
+          "question": "“चौराहा” शब्द में कौन-सा समास है?",
+          "option_1": "द्वंद्व",
+          "option_2": "तत्पुरुष",
+          "option_3": "द्विगु",
+          "option_4": "अव्ययीभाव",
+          "correct_answer": "3",
+          "note": "चौराहा का अर्थ है चार राहों का समूह, इसलिए यह द्विगु समास है।",
+          "source": "https://hi.wikipedia.org/wiki/समास"
+        }
+      ]
     }
   ]
 }
